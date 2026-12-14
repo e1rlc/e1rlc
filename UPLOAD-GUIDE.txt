@@ -1,0 +1,17 @@
+UPLOAD GUIDE — e1rlc profile
+
+1. Open https://github.com/e1rlc/e1rlc
+2. Confirm repository is Public and branch is main.
+3. Upload README.md to the repository root.
+4. Upload the entire assets folder beside README.md.
+5. Commit changes, then open https://github.com/e1rlc.
+
+Root layout:
+README.md
+assets/banner.png
+assets/coding.gif
+assets/uniflow.svg
+assets/esam-scholarships.svg
+assets/starry-night.svg
+
+The GIF is a real animated GIF. Stats and contribution images come from external services and may occasionally be rate-limited. GitHub controls the page-wide background and fonts; README cannot globally override the GitHub interface. Project links are not included because their exact URLs have not been confirmed.
