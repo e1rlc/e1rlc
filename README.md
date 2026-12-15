@@ -110,7 +110,7 @@ An interactive night-sky experience built as a creative front-end project.
 
 **Thanks for visiting!**
 
-*Build • Learn • Solve • Improve*
+*Made with love by Nawaf*
 
 <a href="mailto:e1rlc.100iq@gmail.com">e1rlc.100iq@gmail.com</a>
 
